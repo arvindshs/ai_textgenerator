@@ -1,0 +1,57 @@
+# -------------------------
+# Python / Flask Project
+# -------------------------
+
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Flask specific
+instance/
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Coverage / Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Torch / Transformers Models (checkpoints, weights, cache)
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.h5
+
+# Hugging Face cache (huge files, can redownload)
+~/.cache/huggingface/
+transformers_cache/
+torch_cache/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sensitive files
+.env
+*.pem
+*.key
